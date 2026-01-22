@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registeration</title>
+</head>
+<style>
+    body {
+        background-color: powderblue;
+        text-align: center;
+    }
+
+    label {
+    font-weight: bold;
+    }
+    
+    form {
+    width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: white;
+    }
+    input :invalid{
+        border: 2px #ff2c2c
+    }
+   
+    input {
+    width: 90%;
+    border: 2px solid #0077cc;
+    background-color: #f0f8ff;
+    padding: 8px;
+    border-radius: 5px;
+    }
+    button {
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+
+    
+</style>
+
+
+
+<body>
+
+    <h1>Student Registeration</h1>
+
+    <form>
+        <label for="name">Full Name: </label><br>
+        <input
+            type="text"
+            id="name"
+            name="name"
+            required
+            minlength="9"
+            maxlength="50"
+            placeholder="Enter full name">
+            <br><br>
+
+        <label for="email">Email: </label><br>
+        <input
+            type="email"
+            id="email"
+            name="email"
+            required
+            placeholder="Enter email">
+            <br><br>
+
+        <label for="age">Age: </label><br>
+        <input
+            type="number"
+            id="age"
+            name="age"
+            required
+            min="16"
+            max="30"
+            placeholder="Enter age">
+            <br><br>
+
+        <button type="submit" onclick="test()">Register</button>
+
+
+            
+
+        
+
+    </form>
+    
+</body>
+</html>
